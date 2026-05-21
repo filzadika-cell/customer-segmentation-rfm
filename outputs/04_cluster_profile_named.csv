@@ -1,0 +1,5 @@
+Cluster,Customers,Recency_mean,Recency_median,Frequency_mean,Frequency_median,Monetary_mean,Monetary_median,Monetary_total,pct_customers,pct_revenue,Segment
+1,1044,46.95,39.0,7.86,7.0,1168.08,1031.31,1219475.19,24.1,58.6,Champions
+3,1418,80.26,75.0,2.96,3.0,432.96,397.78,613936.14,32.8,29.5,Loyal / Potential Loyalists
+0,893,232.07,225.0,1.16,1.0,159.97,126.47,142857.58,20.7,6.9,Hibernating / Lost
+2,969,91.83,93.0,1.18,1.0,109.43,99.91,106041.94,22.4,5.1,At-Risk / Need Attention

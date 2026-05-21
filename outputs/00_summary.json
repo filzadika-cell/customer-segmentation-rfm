@@ -1,0 +1,11 @@
+{
+  "snapshot_date": "2011-12-09",
+  "n_transactions_clean": 109736,
+  "n_customers": 4324,
+  "total_revenue": 2082310.85,
+  "best_k": 4,
+  "best_silhouette": 0.34581614149389633,
+  "best_davies_bouldin": 0.9651503526474537,
+  "kmeans_vs_hierarchical_ari": 0.3596670896377721,
+  "pareto_pct_revenue_top20": 54.19611678054698
+}
